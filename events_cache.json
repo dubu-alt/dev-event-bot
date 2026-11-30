@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-11-29T04:23:13.639667",
+  "updated_at": "2026-11-30T04:54:55.816253",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3510,18 +3510,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-11-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122428937740363",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122432330932295",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 서울관광 프롬프톤 (Seoul Tourism Prompt-thon)",
@@ -3534,18 +3523,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-11-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122428937740363",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122432330932295",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "클라우드 ROI 극대화를 위한 비용 최적화(FinOps) 및 아키텍처 실무 (부산)",
@@ -3811,18 +3789,7 @@
       ],
       "sent_at": "2026-11-20T04:42:54.923428",
       "deadline": "2026-11-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1573196926810071182",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1573196928664076360",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 창업도시 프로젝트 지역문제 해결형 AI활용 경진대회 (대구 로컬 AI 그라운드)",
@@ -3935,18 +3902,7 @@
       ],
       "sent_at": "2026-11-21T04:38:39.220015",
       "deadline": "2026-11-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1573558240560554005",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1573558241667973125",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 오픈소스 페스티벌",
@@ -4144,18 +4100,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-11-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Build with Qwen: AutoRAG Hackathon 2026",
@@ -4168,18 +4113,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-11-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "ForwardThon 2026 — 기업의 숫자를 바꾸는 FDE 해커톤",
