@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-01T12:47:57.371099",
+  "updated_at": "2026-12-02T18:57:34.950569",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3884,18 +3884,7 @@
       ],
       "sent_at": "2026-11-21T04:38:39.220015",
       "deadline": "2026-12-01",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1573558240560554005",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1573558241667973125",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AI와 함께 앱 출시부터 운영·수익화까지! 6주 만에 팀으로 완성하는 프로젝트 [스위프 앱 8기]",
@@ -4084,18 +4073,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-01",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "오렌지파크 해커톤 | 아이디어를 MVP로, 첫 고객을 만나기",
@@ -4108,18 +4086,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-01",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "HSK Chain Horizon Hackathon · Seoul",
@@ -5090,6 +5057,222 @@
         {
           "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
           "id": "1577305258894565467",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2026 사이버보안 정책 포럼 워크숍",
+      "url": "https://event-us.kr/2026cybersecurity/event/138719",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`, `기술일반`",
+        "주최: 과학기술정보통신부 · 사이버보안 정책 포럼",
+        "접수: 11. 20(금) ~ 12. 03(목) 17:00"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-03",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "제8회 인공지능과 미래융합기술 워크숍 — 피지컬 AI 기술과 미래사회",
+      "url": "https://event-us.kr/pknuswsw/event/141363",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `오프라인(부산)`, `무료`, `세미나`, `AI`",
+        "주최: 국립부경대학교 · 국립부경대학교 소프트웨어융합혁신원",
+        "접수: 11. 30(월) ~ 12. 03(목) 23:30"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-03",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "YAPP × goorm 해커톤 2026 (얍커톤)",
+      "url": "https://www.yapp.co.kr/hackathon",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 성동구)`, `무료`, `대회`, `AI`",
+        "주최: YAPP · goorm",
+        "접수: 11. 28(토) 17:00 ~ 12. 05(토) 23:59"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-05",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2026 채널톡 Year-End Meetup",
+      "url": "https://luma.com/channel-ktfe",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `AI`",
+        "주최: 채널코퍼레이션",
+        "접수: 11. 30(월) ~ 12. 11(금) 17:00"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-11",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
+      "url": "https://forms.gle/vw5qxDLS2HKqjioB6",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 관악구)`, `무료`, `대회`, `AI`",
+        "주최: 서울대학교 ANCHOR 사업단",
+        "접수: 11. 30(월) ~ 12. 14(월) 23:59"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-14",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Dot4 연말 밋업",
+      "url": "https://ticketa.co/event/gywvs0df",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`",
+        "주최: Dot4",
+        "접수: 12. 02(수) 09:00 ~ 12. 17(목) 13:30"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-17",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "매경 AladdinX AI 창업경진대회",
+      "url": "https://challenge.vibe-x.app/entrys",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: 매일경제 · 고투엑스(GotoX)",
+        "접수: 12. 01(화) ~ 12. 20(일) 23:59"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-20",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2027 KRAFTON AI FELLOWSHIP PROGRAM",
+      "url": "https://aifellowship.krafton.com/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `오프라인(서울 강남구)`, `무료`, `교육`, `AI`",
+        "주최: 크래프톤(KRAFTON AI)",
+        "접수: 12. 02(수) 10:00 ~ 12. 27(일) 11:59"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2026-12-27",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "월간 해커톤: HUMAN IN THE LOOP",
+      "url": "https://daker.ai/public/hackathons/dacon-human-in-the-loop-2026",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: 데이콘(DACON)",
+        "접수: 12. 02(수) 10:00 ~ 01. 04(월) 10:00"
+      ],
+      "sent_at": "2026-12-02T18:57:34.950569",
+      "deadline": "2028-01-04",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1577760664665989182",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1577760678968688641",
           "style": "compact"
         }
       ]
