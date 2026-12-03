@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-02T18:57:34.950569",
+  "updated_at": "2026-12-03T22:39:57.807814",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3073,18 +3073,7 @@
       ],
       "sent_at": "2026-11-10T05:01:35.230349",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1569577748027015309",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1569577751633993779",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "eat.pl 잇플 수익화 챌린지 (K-SKILL × EAT.PL)",
@@ -3323,18 +3312,7 @@
       ],
       "sent_at": "2026-11-13T03:55:45.313454",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1570648342466404355",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1570648344550973483",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Microsoft Ignite 2026 Recap :: 전문가와 함께 최신 기술 짚어보기",
@@ -3527,18 +3505,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122428937740363",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122432330932295",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "사이드테이블 네트워킹",
@@ -3551,18 +3518,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122428937740363",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122432330932295",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Become a self-driving company + workshop",
@@ -4496,18 +4452,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "22회 보안잇 오프모임 | 보안 리더가 말하는 일 잘하는 실무자",
@@ -4520,18 +4465,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "제1회 리로그 라이트톤(Rilog Writhon)",
@@ -4928,18 +4862,7 @@
       ],
       "sent_at": "2026-12-01T12:47:57.371099",
       "deadline": "2026-12-02",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577305256516124848",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577305258894565467",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Microsoft & KOSS Copilot 무료 웨비나 | AI를 사용하는 조직에서 AI가 일하는 조직으로",
@@ -5273,6 +5196,30 @@
         {
           "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
           "id": "1577760678968688641",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Yellow Korea Meetup #4: AI 에이전트 & 24/7 통합 마켓 커피챗",
+      "url": "https://luma.com/yellowkr4",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `블록체인`, `AI`",
+        "주최: Yellow Korea · 코인이지(CoinEasy)",
+        "일시: 12. 05(토) 13:00 ~ 12. 05(토) 15:00"
+      ],
+      "sent_at": "2026-12-03T22:39:57.807814",
+      "deadline": "2026-12-05",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1578179016748175573",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1578179020313464905",
           "style": "compact"
         }
       ]
