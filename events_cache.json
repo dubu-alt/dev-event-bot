@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-05T05:00:05.123979",
+  "updated_at": "2026-12-06T04:41:08.793196",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3101,18 +3101,7 @@
       ],
       "sent_at": "2026-11-10T05:01:35.230349",
       "deadline": "2026-12-05",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1569577748027015309",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1569577751633993779",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "아이펠 AI 리서처 20기 (AI 논문 연구 심화 부트캠프)",
@@ -4403,18 +4392,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-05",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Codex Community Hackathon – Suwon",
@@ -4427,18 +4405,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-05",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 제5회 대국민 K-water AI 경진대회",
@@ -4911,18 +4878,7 @@
       ],
       "sent_at": "2026-12-02T18:57:34.950569",
       "deadline": "2026-12-05",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577760664665989182",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577760678968688641",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 채널톡 Year-End Meetup",
@@ -5079,18 +5035,7 @@
       ],
       "sent_at": "2026-12-03T22:39:57.807814",
       "deadline": "2026-12-05",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1578179016748175573",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1578179020313464905",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     }
   ]
 }
