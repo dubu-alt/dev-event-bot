@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-06T04:41:08.793196",
+  "updated_at": "2026-12-07T04:59:05.723789",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3281,18 +3281,7 @@
       ],
       "sent_at": "2026-11-13T03:55:45.313454",
       "deadline": "2026-12-06",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1570648342466404355",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1570648344550973483",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[세종테크노파크] 사이버 공격과 위협의 이해 (온라인 무료 교육)",
@@ -3765,18 +3754,7 @@
       ],
       "sent_at": "2026-11-21T04:38:39.220015",
       "deadline": "2026-12-06",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1573558240560554005",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1573558241667973125",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "제25회 산기협 AX혁신포럼 | AI 대전환 시대: Agentic AI에서 Physical AI까지",
@@ -3980,18 +3958,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-06",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
@@ -4418,18 +4385,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-06",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)",
@@ -4442,18 +4398,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-06",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Google Cloud Fundamentals: Vertex AI for Machine Learning Practitioners",
@@ -5036,6 +4981,270 @@
       "sent_at": "2026-12-03T22:39:57.807814",
       "deadline": "2026-12-05",
       "messages": []
+    },
+    {
+      "title": "파이썬 AI 공급망 보안 심포지엄 2026",
+      "url": "https://event-us.kr/pythonkorea/event/141733",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 중구)`, `유료`, `세미나`, `AI`",
+        "주최: 사단법인 파이썬 사용자 모임 · Python Asia Organization",
+        "접수: 12. 03(목) 19:00 ~ 12. 09(수) 17:00"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-09",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "해킹 비용이 0에 수렴할 때: 공격자가 본 AI 시대 방어 전략",
+      "url": "https://event-us.kr/theori/event/141669",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `기술일반`",
+        "주최: 티오리(Theori)",
+        "접수: 12. 03(목) 16:00 ~ 12. 09(수) 18:00"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-09",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSculdM5dSvWcp9zjHInYFtysTGQHDpr-p9CJgKm1xqXNd7CRw/viewform",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(대전)`, `무료`, `대회`, `AI`",
+        "주최: 중부대학교 도농복합경제지원센터 (운영: 팀모노리스)",
+        "접수: 11. 17(화) ~ 12. 13(일) 23:59"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWSKRUG Product Engineering 소모임 (12/14)",
+      "url": "https://www.meetup.com/awskrug/events/317669021/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`",
+        "주최: AWSKRUG",
+        "일시: 12. 14(월) 19:00 ~ 12. 14(월) 20:30"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-14",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Seoul iOS Meetup [December 2026]",
+      "url": "https://luma.com/pdddatxb",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `기술일반`",
+        "주최: Seoul iOS Meetup",
+        "일시: 12. 15(화) 18:30 ~ 12. 15(화) 21:30"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-15",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AI로 혼자 게임 만들어 성공하기 : 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것",
+      "url": "https://event-us.kr/datanet/event/141619",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `세미나`, `AI`",
+        "주최: 데브멘토",
+        "접수: 12. 02(수) 20:00 ~ 12. 15(화) 16:00"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-15",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "쏟아지는 AI 보안 규제, 어떤 준비가 필요할까요? [AI 보안 가이드라인 무료 웨비나]",
+      "url": "https://event-us.kr/selectstar/event/141603",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `AI`",
+        "주최: 셀렉트스타",
+        "접수: 12. 02(수) 17:00 ~ 12. 15(화) 23:59"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-15",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Codex Community Meetup – Suwon",
+      "url": "https://luma.com/d7pj0xzb",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(경기 수원)`, `무료`, `모임`, `AI`",
+        "주최: Codex Community",
+        "일시: 12. 19(토) 13:00 ~ 12. 19(토) 18:00"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-19",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
+      "url": "https://selectstar.ai/redteamchallenge/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `대회`, `AI`",
+        "주최: 과학기술정보통신부 · 인공지능안전연구소 · 셀렉트스타",
+        "접수: 12. 02(수) 17:00 ~ 12. 19(토) 23:59"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-19",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWSKRUG #Busan지역 소모임 - LLM Gateway 결산 / AWS re:Invent 2026을 알면 트렌드가 보인다 (12월 21일)",
+      "url": "https://www.meetup.com/awskrug/events/317667487/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(부산)`, `무료`, `모임`, `클라우드`",
+        "주최: AWSKRUG · 부산정보산업진흥원(BIPA)",
+        "일시: 12. 21(월) 16:00 ~ 12. 21(월) 20:00"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2026-12-21",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Seoul Physical AI & Robotics Conference 2027",
+      "url": "https://event-us.kr/hacklabrobotics/event/141768",
+      "month": "27년 03월",
+      "metadata": [
+        "분류: `오프라인(서울 성동구)`, `유료`, `세미나`, `AI`",
+        "주최: HackLab",
+        "접수: 12. 04(금) 14:00 ~ 03. 25(목) 23:30"
+      ],
+      "sent_at": "2026-12-07T04:59:05.723789",
+      "deadline": "2028-03-25",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579361591487635457",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
     }
   ]
 }
