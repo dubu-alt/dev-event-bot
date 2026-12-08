@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-07T04:59:05.723789",
+  "updated_at": "2026-12-08T08:54:10.818201",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -2611,18 +2611,7 @@
       ],
       "sent_at": "2026-10-28T02:53:11.957132",
       "deadline": "2026-12-07",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1564834403107086450",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1564834411092901919",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 HAI(하이)! - Hecto AI x Wallet Service Challenge",
@@ -3639,18 +3628,7 @@
       ],
       "sent_at": "2026-11-20T04:42:54.923428",
       "deadline": "2026-12-07",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1573196926810071182",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1573196928664076360",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[GDGoC Konkuk] Open Session 11/24",
@@ -3971,18 +3949,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-07",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 강원 AI 창업아이디어 경진대회",
@@ -3995,18 +3962,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-07",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2027년도 Apple 디벨로퍼 아카데미 6기 일반 전형 모집",
@@ -4411,18 +4367,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-07",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "대구광역시 남구 AI 행정혁신 경진대회",
@@ -5242,6 +5187,54 @@
         {
           "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
           "id": "1579361593525932083",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)",
+      "url": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: Parsewave",
+        "접수: 11. 24(화) ~ 12. 13(일)"
+      ],
+      "sent_at": "2026-12-08T08:54:10.818201",
+      "deadline": "2026-12-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579783140413677630",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579783142846365716",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2026 LangChain Personal Agent Hackathon",
+      "url": "https://aifactory.space/ko/competitions/9326",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: LangChain KR · AIFactory",
+        "접수: 12. 01(화) 23:17 ~ 12. 21(월) 20:00"
+      ],
+      "sent_at": "2026-12-08T08:54:10.818201",
+      "deadline": "2026-12-21",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1579783140413677630",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1579783142846365716",
           "style": "compact"
         }
       ]
