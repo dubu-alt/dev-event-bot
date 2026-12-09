@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-08T08:54:10.818201",
+  "updated_at": "2026-12-09T08:22:05.734878",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -5235,6 +5235,198 @@
         {
           "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
           "id": "1579783142846365716",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AI로 만든 내 서비스, 운영은 어떻게 해야할까?",
+      "url": "https://monithub.io/news/server-monitoring-webinar-2026-12-12",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `기술일반`",
+        "주최: Monithub(모닛허브)",
+        "일시: 12. 12(토) 14:00 ~ 12. 12(토) 15:30"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-12",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?",
+      "url": "https://ticketa.co/event/78okq2o8",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `기술일반`",
+        "주최: After Tech Club",
+        "접수: 12. 07(월) 12:00 ~ 12. 13(일) 12:00"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Beaver Dam Community Day : Season Finale",
+      "url": "https://event-us.kr/beaverdam/event/141294",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `클라우드`",
+        "주최: Beaver Dam",
+        "접수: 11. 30(월) ~ 12. 13(일) 23:59"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이",
+      "url": "https://event-us.kr/gghcs/event/141592",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(경기 성남)`, `무료`, `세미나`, `AI`",
+        "주최: 한국콘텐츠진흥원 · 글로벌게임허브센터",
+        "접수: 12. 07(월) 14:00 ~ 12. 14(월) 17:00"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-14",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[AI허브 안심존] Hands-On 데이터분석 : 미개방 데이터 체험",
+      "url": "https://onoffmix.com/event/354817",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(경기 성남)`, `무료`, `세미나`, `AI`",
+        "주최: 과학기술정보통신부 · 한국지능정보사회진흥원(NIA) AI허브 안심존",
+        "접수: 12. 07(월) ~ 12. 18(금)"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-18",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Codex Community Meetup: Seoul",
+      "url": "https://luma.com/fooao3dk",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울)`, `무료`, `모임`, `AI`",
+        "주최: Codex Community Korea",
+        "일시: 12. 19(토) 12:00 ~ 12. 19(토) 16:00"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-19",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Children in STEM · Online Hackathon",
+      "url": "https://www.craftora.tech/hackathons/children-in-stem/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `기술일반`",
+        "주최: Teen Build (Craftora)",
+        "접수: 12. 05(토) 09:30 ~ 12. 19(토) 09:30"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-19",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AstraFlow 실습 워크숍: 미니 LLM 게이트웨이 만들기",
+      "url": "https://luma.com/wqsb0ggx",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 서초구)`, `무료`, `세미나`, `AI`",
+        "주최: AstraFlow × UCloud Global",
+        "일시: 12. 23(수) 19:00 ~ 12. 23(수) 21:30"
+      ],
+      "sent_at": "2026-12-09T08:22:05.734878",
+      "deadline": "2026-12-23",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1580137454063583343",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1580137455917600869",
           "style": "compact"
         }
       ]
