@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-09T08:22:05.734878",
+  "updated_at": "2026-12-10T11:54:23.500420",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3745,18 +3745,7 @@
       ],
       "sent_at": "2026-11-21T04:38:39.220015",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1573558240560554005",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1573558241667973125",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "THE PIONEERS | 팀스파르타 제품조직 AX 세미나",
@@ -3975,18 +3964,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "n8n Meetup Seoul · Year-End Meetup 2026",
@@ -3999,18 +3977,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "제41회 IT 인프라 & 네트워크 전문가 따라잡기 'N.EX.T' 정기 기술 세미나",
@@ -4023,18 +3990,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687500973117601",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687503741358112",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AX Failure Con — 기업 AI 전환의 실패와 교훈",
@@ -4380,18 +4336,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AWSKRUG 자격증 #Cert 소모임 - AI Business Strategist 취득 스터디 (12월 10일)",
@@ -4938,18 +4883,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "해킹 비용이 0에 수렴할 때: 공격자가 본 AI 시대 방어 전략",
@@ -4962,18 +4896,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-09",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
