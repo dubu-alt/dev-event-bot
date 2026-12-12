@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-11T12:38:37.054362",
+  "updated_at": "2026-12-12T12:48:43.161887",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3517,18 +3517,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122428937740363",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122432330932295",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "GitHub Copilot 샌드박싱 워크샵",
@@ -3541,18 +3530,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122428937740363",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122432330932295",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Vibe Coders Jam Session: feat. Base44",
@@ -4031,18 +4009,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687502600507467",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687508157956167",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AutoRAG Agent 오픈소스 컨퍼런스 2026",
@@ -4331,18 +4298,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "LISAthon-ADAPT 2026 (Attack & Defense Arena for Platform Threats)",
@@ -4355,18 +4311,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 DevFest Golang Korea",
@@ -4538,18 +4483,7 @@
       ],
       "sent_at": "2026-12-01T12:47:57.371099",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577305256516124848",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577305258894565467",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "잇츠 스터디 5기 프로젝트 발표회",
@@ -4649,18 +4583,7 @@
       ],
       "sent_at": "2026-12-02T18:57:34.950569",
       "deadline": "2026-12-11",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577760664665989182",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577760678968688641",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
