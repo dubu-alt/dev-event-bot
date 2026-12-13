@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-12T12:48:43.161887",
+  "updated_at": "2026-12-13T10:38:15.176243",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3543,18 +3543,7 @@
       ],
       "sent_at": "2026-11-17T05:33:14.777952",
       "deadline": "2026-12-12",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1572122430540087367",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1572122436449607681",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "TripPups AI Game Hackathon 2026",
@@ -4324,18 +4313,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-12",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[잇츠맨 웨비나] 프론티어 AI 공격의 실체를 목격하라 — PHP2Shell을 포함한 실제 프론티어 AI 공격사례 분석과 대응 전략",
@@ -5019,18 +4997,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-12",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "🌊 After Tech Club: vol 3. 꿈꾸는 메이커가 되었나요?",
