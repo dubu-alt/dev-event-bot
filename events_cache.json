@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-13T10:38:15.176243",
+  "updated_at": "2026-12-14T11:22:40.519524",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -3103,18 +3103,7 @@
       ],
       "sent_at": "2026-11-10T05:01:35.230349",
       "deadline": "2026-12-13",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1569577748027015309",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1569577751633993779",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "사이프(SIPE) 6기 모집",
@@ -4733,18 +4722,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-13",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AWSKRUG Product Engineering 소모임 (12/14)",
@@ -4949,18 +4927,7 @@
       ],
       "sent_at": "2026-12-08T08:54:10.818201",
       "deadline": "2026-12-13",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579783140413677630",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579783142846365716",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 LangChain Personal Agent Hackathon",
@@ -5010,18 +4977,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-13",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Beaver Dam Community Day : Season Finale",
@@ -5034,18 +4990,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-13",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "「The 우아한 게임 이야기 : Bridge to the Next」 — 글로벌게임허브센터 네트워킹데이",
@@ -5163,6 +5108,366 @@
         {
           "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
           "id": "1580137455917600869",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[무료 세미나] AI 코딩에 개발자의 설계와 검증 더하기 : 프로덕트의 의도부터 코드의 품질까지",
+      "url": "https://fastcampus.co.kr/event_online_agentcoding11",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `AI`",
+        "주최: 패스트캠퍼스",
+        "접수: 12. 08(화) 12:00 ~ 12. 17(목) 17:00"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-17",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWSKRUG 데브옵스 #DevOps 소모임 26번째 밋업 - re:Invent reCap (12월 22일)",
+      "url": "https://www.meetup.com/awskrug/events/317743552/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `클라우드`",
+        "주최: AWSKRUG",
+        "접수: 12. 11(금) ~ 12. 17(목)"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-17",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWSKRUG 네트워크 #network 소모임 (12월 23일)",
+      "url": "https://www.meetup.com/awskrug/events/317799429/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `클라우드`",
+        "주최: AWSKRUG",
+        "접수: 12. 14(월) ~ 12. 18(금)"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-18",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "우리테크 12월 웨비나: 크리스마스 선물, 설렘 뒤에 숨겨진 숫자들 (RealPivot2 · RealBoard)",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOI8Cw_UpfpYdzWZRSeQfstZRW3AmuWvyHjml4ECUJi6J0fg/viewform",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `기술일반`",
+        "주최: 우리테크 (RealGrid)",
+        "일시: 12. 22(화) 14:00 ~ 12. 22(화) 15:30"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-22",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWSKRUG #Security 소모임 - 송년회 & re:Invent 보안 부문 Recap [12월 22일(화)]",
+      "url": "https://www.meetup.com/awskrug/events/317788601/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `클라우드`",
+        "주최: AWSKRUG",
+        "접수: 12. 14(월) ~ 12. 22(화) 19:00"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-22",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
+      "url": "https://luma.com/yellowkr5",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `블록체인`",
+        "주최: Yellow Korea · 코인이지(CoinEasy)",
+        "일시: 12. 26(토) 12:00 ~ 12. 26(토) 14:00"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-26",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "성균관대학교 AI캠퍼스 임베디드 & 온디바이스 AI 개발 전문가 양성과정 (100% 국비지원)",
+      "url": "https://skku-on.vercel.app/",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(경기 성남)`, `무료`, `교육`, `AI`",
+        "주최: 성균관대학교 AI캠퍼스",
+        "접수: 12. 07(월) 14:55 ~ 12. 29(화) 23:59"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2026-12-29",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
+      "url": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `오프라인`, `무료`, `대회`, `AI`",
+        "주최: 한국기술교육대학교 앵커사업단",
+        "접수: 12. 08(화) ~ 01. 02(토) 23:59"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-02",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "HACK:ON 겨울 AI 해커톤",
+      "url": "https://hackon.kr/e/629ff289",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 마포구)`, `무료`, `대회`, `AI`",
+        "주최: HACK:ON",
+        "접수: 12. 06(일) ~ 01. 04(월) 23:59"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-04",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[Track 1] AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+      "url": "https://aifactory.space/ko/competitions/9332",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: 과학기술정보통신부",
+        "접수: 12. 11(금) 13:00 ~ 01. 07(목) 18:00"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-07",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[Track 2] AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)",
+      "url": "https://aifactory.space/ko/competitions/9333",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: 과학기술정보통신부",
+        "접수: 12. 11(금) 13:00 ~ 01. 07(목) 18:00"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-07",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Apple 디벨로퍼 아카데미 - 세미나: 파운데이션 지원 시작하기",
+      "url": "https://developeracademy.postech.ac.kr/event/foundation-seminar-jan13",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `기술일반`",
+        "주최: Apple Developer Academy @ POSTECH",
+        "일시: 01. 13(수) 19:00 ~ 01. 13(수) 20:00"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2027-01-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2026.zip",
+      "url": "https://event-us.kr/unzip/event/142160",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울)`, `유료`, `모임`, `기술일반`",
+        "주최: UNZIP",
+        "접수: 12. 10(목) ~ 01. 14(목)"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-14",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Speed Demon II: Golden Gate Grand Prix — 느린 언어 최적화 온라인 해커톤",
+      "url": "https://speeddemon.dev/2027/kr/",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `기술일반`",
+        "주최: Hackathon Raptors",
+        "접수: 12. 14(월) ~ 01. 29(금) 23:59"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-29",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "첫선 — 제1회 AI 창작·메이커 등단전",
+      "url": "https://silsokplus.com/expo?ref=devevent",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: 실속플러스 · 첫선 운영팀",
+        "접수: 12. 12(토) ~ 01. 31(일)"
+      ],
+      "sent_at": "2026-12-14T11:22:40.519524",
+      "deadline": "2028-01-31",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1581994847479271455",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1581994850910343199",
           "style": "compact"
         }
       ]
