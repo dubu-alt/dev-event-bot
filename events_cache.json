@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-14T11:22:40.519524",
+  "updated_at": "2026-12-15T17:26:02.216162",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4000,18 +4000,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-14",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687502600507467",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687508157956167",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 국가시범도시 AI 아이디어·기술 공모전",
@@ -4024,18 +4013,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-14",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687502600507467",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687508157956167",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "MUG Seoul DEC 2026 - MongoDB 2026 Highlights",
@@ -4463,18 +4441,7 @@
       ],
       "sent_at": "2026-12-01T12:47:57.371099",
       "deadline": "2026-12-14",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577305256516124848",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577305258894565467",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "창업천재단 2027 BATCH 공개 오디션",
@@ -4563,18 +4530,7 @@
       ],
       "sent_at": "2026-12-02T18:57:34.950569",
       "deadline": "2026-12-14",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577760664665989182",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577760678968688641",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Dot4 연말 밋업",
@@ -4735,18 +4691,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-14",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Seoul iOS Meetup [December 2026]",
@@ -5003,18 +4948,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-14",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[AI허브 안심존] Hands-On 데이터분석 : 미개방 데이터 체험",
