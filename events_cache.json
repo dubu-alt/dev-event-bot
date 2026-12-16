@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-15T17:26:02.216162",
+  "updated_at": "2026-12-16T10:29:12.982327",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4026,18 +4026,7 @@
       ],
       "sent_at": "2026-11-24T07:25:55.847403",
       "deadline": "2026-12-15",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1574687502600507467",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1574687508157956167",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[잇츠맨 웨비나] PostgreSQL for the Enterprise — 안정성, 관리, 기술지원을 어떻게 확보할 것인가?",
@@ -4293,18 +4282,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-15",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AAIF Daegu: AI Agent Show & Tell",
@@ -4704,18 +4682,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-15",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AI로 혼자 게임 만들어 성공하기 : 슬롯바운드 개발자가 공개하는 1인 개발의 모든 것",
@@ -4728,18 +4695,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-15",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "쏟아지는 AI 보안 규제, 어떤 준비가 필요할까요? [AI 보안 가이드라인 무료 웨비나]",
@@ -4752,18 +4708,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-15",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Codex Community Meetup – Suwon",
