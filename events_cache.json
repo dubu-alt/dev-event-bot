@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-18T03:00:20.465485",
+  "updated_at": "2026-12-19T02:57:06.977369",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4310,18 +4310,7 @@
       ],
       "sent_at": "2026-11-27T05:42:25.613912",
       "deadline": "2026-12-18",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1575748617782689945",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1575748620475699231",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "대학생을 위한 정보보호 기술과 AI 시대의 보안 역량 (강원정보보호지원센터 정보보호 전문교육)",
@@ -4862,18 +4851,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-18",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Codex Community Meetup: Seoul",
@@ -4984,18 +4962,7 @@
       ],
       "sent_at": "2026-12-14T11:22:40.519524",
       "deadline": "2026-12-18",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1581994847479271455",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1581994850910343199",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "우리테크 12월 웨비나: 크리스마스 선물, 설렘 뒤에 숨겨진 숫자들 (RealPivot2 · RealBoard)",
