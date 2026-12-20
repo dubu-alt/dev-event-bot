@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-19T02:57:06.977369",
+  "updated_at": "2026-12-20T02:41:50.714952",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4666,18 +4666,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-19",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
@@ -4690,18 +4679,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-19",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AWSKRUG #Busan지역 소모임 - LLM Gateway 결산 / AWS re:Invent 2026을 알면 트렌드가 보인다 (12월 21일)",
@@ -4864,18 +4842,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-19",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Children in STEM · Online Hackathon",
@@ -4888,18 +4855,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-19",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AstraFlow 실습 워크숍: 미니 LLM 게이트웨이 만들기",
