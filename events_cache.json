@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-20T02:41:50.714952",
+  "updated_at": "2026-12-21T02:57:48.252118",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4490,18 +4490,7 @@
       ],
       "sent_at": "2026-12-02T18:57:34.950569",
       "deadline": "2026-12-20",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577760664665989182",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577760678968688641",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2027 KRAFTON AI FELLOWSHIP PROGRAM",
