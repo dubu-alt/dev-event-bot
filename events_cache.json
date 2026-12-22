@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-21T02:57:48.252118",
+  "updated_at": "2026-12-22T04:43:09.684203",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -2624,18 +2624,7 @@
       ],
       "sent_at": "2026-10-28T02:53:11.957132",
       "deadline": "2026-12-21",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1564834403107086450",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1564834411092901919",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "OBA.RUN 2nd 해커톤",
@@ -4681,18 +4670,7 @@
       ],
       "sent_at": "2026-12-07T04:59:05.723789",
       "deadline": "2026-12-21",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579361591487635457",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579361593525932083",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Seoul Physical AI & Robotics Conference 2027",
@@ -4742,18 +4720,7 @@
       ],
       "sent_at": "2026-12-08T08:54:10.818201",
       "deadline": "2026-12-21",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1579783140413677630",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1579783142846365716",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AI로 만든 내 서비스, 운영은 어떻게 해야할까?",
@@ -5208,18 +5175,7 @@
       ],
       "sent_at": "2026-12-18T03:00:20.465485",
       "deadline": "2026-12-21",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1583317977200074814",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1583317980333211799",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[오픈세미나] Rust가 주목 받는 이유와 AI 비서 서비스의 작동 구조 뜯어보기",
