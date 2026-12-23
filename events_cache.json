@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-22T04:43:09.684203",
+  "updated_at": "2026-12-23T03:54:21.618405",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4887,18 +4887,7 @@
       ],
       "sent_at": "2026-12-14T11:22:40.519524",
       "deadline": "2026-12-22",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1581994847479271455",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1581994850910343199",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AWSKRUG #Security 소모임 - 송년회 & re:Invent 보안 부문 Recap [12월 22일(화)]",
@@ -4911,18 +4900,7 @@
       ],
       "sent_at": "2026-12-14T11:22:40.519524",
       "deadline": "2026-12-22",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1581994847479271455",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1581994850910343199",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "Yellow Korea Meetup #5: Web3 특강 & 피자 · 커피챗",
