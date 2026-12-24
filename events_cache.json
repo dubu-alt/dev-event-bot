@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-23T03:54:21.618405",
+  "updated_at": "2026-12-24T03:57:50.419364",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4824,18 +4824,7 @@
       ],
       "sent_at": "2026-12-09T08:22:05.734878",
       "deadline": "2026-12-23",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1580137454063583343",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1580137455917600869",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[무료 세미나] AI 코딩에 개발자의 설계와 검증 더하기 : 프로덕트의 의도부터 코드의 품질까지",
