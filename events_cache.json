@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-26T03:41:50.316942",
+  "updated_at": "2026-12-27T03:14:04.825069",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4902,18 +4902,7 @@
       ],
       "sent_at": "2026-12-14T11:22:40.519524",
       "deadline": "2026-12-26",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1581994847479271455",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1581994850910343199",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "성균관대학교 AI캠퍼스 임베디드 & 온디바이스 AI 개발 전문가 양성과정 (100% 국비지원)",
