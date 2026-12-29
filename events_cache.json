@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-28T03:45:51.280493",
+  "updated_at": "2026-12-29T05:10:14.338062",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -5382,6 +5382,798 @@
         {
           "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
           "id": "1583317980333211799",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "젬파이밋업 49 x H.I.P : 어쨌든, 게임은 사람이 만드니까.",
+      "url": "https://event-us.kr/zempie/event/142795",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 마포구)`, `유료`, `모임`, `기술일반`",
+        "주최: 젬파이 · H.I.P(홍대 인디 플레이)",
+        "접수: 12. 21(월) ~ 12. 29(화) 16:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2026-12-29",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2027년, 기업의 AI 전환을 이끄는 FDE는 어떻게 일할까? — AX 과제 발굴부터 폐쇄망 AI 개발까지",
+      "url": "https://event-us.kr/fastcampusfde/event/143151",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `AI`",
+        "주최: 패스트캠퍼스",
+        "접수: 12. 22(화) ~ 12. 29(화) 17:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2026-12-29",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "CoinEasy Seoul Live: Upside Arena Edition",
+      "url": "https://luma.com/upside-seoul",
+      "month": "26년 12월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `블록체인`",
+        "주최: 코인이지(CoinEasy)",
+        "접수: 12. 23(수) ~ 12. 30(수) 18:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2026-12-30",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "CAU AI 창업 해커톤",
+      "url": "https://event-us.kr/no1startrun/event/143187",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 동작구)`, `무료`, `대회`, `AI`",
+        "주최: 중앙대학교 캠퍼스타운추진단 · 스타트런",
+        "접수: 12. 22(화) ~ 01. 03(일) 23:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-03",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Talk Together with FDE",
+      "url": "https://luma.com/4ecr2a8q",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `AI`",
+        "주최: Talk Together",
+        "일시: 01. 08(금) 19:00 ~ 01. 08(금) 22:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-01-08",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "스노우플레이크 유저 그룹 2027 New Year 스페셜 밋업 (19회)",
+      "url": "https://event-us.kr/f1support/event/143210",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `모임`, `클라우드`",
+        "주최: 스노우플레이크코리아 유저그룹",
+        "접수: 12. 23(수) 09:00 ~ 01. 08(금) 21:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-08",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Path.Combine #1: 모각작 워크샵 + 세미나 (그런데 AI를 곁들인)",
+      "url": "https://ticketa.co/event/owv9yeyq",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `AI`",
+        "주최: DevDrive",
+        "접수: 12. 27(일) 17:30 ~ 01. 08(금) 23:59"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-08",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "빌드로그(BuildLog) #001, 천안 상륙 — 바이브 코딩 & 커피",
+      "url": "https://luma.com/wpa57o94",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(충남 천안)`, `무료`, `모임`, `AI`",
+        "주최: 백온(BAEKON)",
+        "접수: 12. 26(토) ~ 01. 09(토) 14:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-09",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "HACK:ON 겨울 AI 해커톤 온라인 부문",
+      "url": "https://hackon.kr/e/1430a87b",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: HACK:ON",
+        "접수: 12. 27(일) ~ 01. 09(토) 23:59"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-09",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Inference Korea Meetup 2027 — 인퍼런스와 오픈소스 커뮤니티의 성장",
+      "url": "https://event-us.kr/langcon/event/143367",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `AI`",
+        "주최: Inference Korea",
+        "접수: 12. 23(수) 19:00 ~ 01. 10(일) 19:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-10",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AI와 함께 기획부터 출시, 운영까지! 6주 만에 팀으로 완성하는 웹 프로젝트 [스위프 웹 17기]",
+      "url": "https://event-us.kr/swypim/event/143424",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `유료`, `모임`, `AI`",
+        "주최: 스위프 (SWYP)",
+        "접수: 12. 24(목) ~ 01. 10(일) 23:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-10",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWSKRUG 플랫폼엔지니어링 모임 - 제조 Enterprise의 AX와 Agentic Engineering (1월 12일)",
+      "url": "https://www.meetup.com/awskrug/events/317922387/",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `모임`, `AI`, `클라우드`",
+        "주최: AWSKRUG",
+        "접수: 12. 24(목) ~ 01. 10(일)"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-10",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "HolyShield 2027 Contest (침투 테스트 대회)",
+      "url": "https://holyshield2027.com/contest",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(경기 부천)`, `무료`, `대회`, `기술일반`",
+        "주최: 가톨릭대학교 CAT-Security",
+        "접수: 12. 18(금) ~ 01. 11(월)"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-11",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[잇츠맨 웨비나] AI 시대의 비즈니스 연속성을 위한 데이터 보안과 사이버 복원력 전략",
+      "url": "https://event-us.kr/itsman/event/143369",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `기술일반`",
+        "주최: 잇츠맨 · 넷앱(NetApp)",
+        "접수: 12. 23(수) ~ 01. 12(화) 14:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-12",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AWS Community Builders Day Korea 2027",
+      "url": "https://event-us.kr/awskrug/event/142749",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `세미나`, `클라우드`",
+        "주최: AWSKRUG · AWS Community Builders",
+        "접수: 12. 21(월) ~ 01. 12(화) 23:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-12",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+      "url": "https://cloud9.devpost.com/",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: Cloud9 · JetBrains",
+        "접수: 11. 18(수) 04:00 ~ 01. 13(수) 04:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "AgentOps 2027",
+      "url": "https://event-us.kr/etnewsinternet/event/142793",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `세미나`, `AI`",
+        "주최: 전자신문인터넷 · 케이모바일",
+        "접수: 12. 21(월) 15:00 ~ 01. 13(수) 15:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-13",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[Aidenteti Crew] BEYOND THE HACK : 빌딩 리캡 with CertiK",
+      "url": "https://luma.com/zmjxnlm9",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울 용산구)`, `무료`, `모임`, `블록체인`",
+        "주최: 아이덴티티 크루(Aidenteti Crew)",
+        "일시: 01. 16(토) 14:00 ~ 01. 16(토) 16:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-01-16",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "2027 AI Career Up Day (TFM 4번째 Tech 밋업)",
+      "url": "https://2026-friend-mixer-conference.vercel.app/",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(경기 성남)`, `무료`, `세미나`, `AI`",
+        "주최: TFM",
+        "일시: 01. 16(토) 13:00 ~ 01. 16(토) 17:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-01-16",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "HolyShield 2027 Conference",
+      "url": "https://holyshield2027.com/conference",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(경기 부천)`, `무료`, `세미나`, `기술일반`",
+        "주최: 가톨릭대학교 CAT-Security",
+        "접수: 12. 18(금) ~ 01. 20(수)"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-20",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336928917725345",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336932017315994",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Techive 열 번째 발표: 배우고 만들고 경험하는 Agent",
+      "url": "https://event-us.kr/techive/event/142776",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(광주)`, `무료`, `세미나`, `AI`",
+        "주최: Techive / 광주과학기술원(GIST)",
+        "접수: 12. 24(목) ~ 01. 21(목) 23:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-21",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "위글톤 1월 · 작심삼일 해커톤",
+      "url": "https://weggle-plus.co.kr/wegglethon/2027-01",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(서울)`, `유료`, `대회`, `AI`",
+        "주최: Weggle-plus",
+        "접수: 12. 26(토) ~ 01. 23(토) 12:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-23",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Twilio Voice AI Hackathon",
+      "url": "https://twilio.devpost.com/",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: Twilio",
+        "접수: 12. 02(수) 02:00 ~ 01. 26(화) 10:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-26",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Ignite //localhost Daegu",
+      "url": "https://globalai.community/e/kvw3behi",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(대구)`, `무료`, `세미나`, `AI`",
+        "주최: 맞다AI가",
+        "일시: 01. 30(토) 12:00 ~ 01. 30(토) 18:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-01-30",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "GGJ27 BUSAN INDIEBU (글로벌 게임잼 2027 부산)",
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj27-busan-indiebu",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(부산)`, `무료`, `대회`, `기술일반`",
+        "주최: 인디부",
+        "일시: 01. 29(금) 15:00 ~ 01. 31(일) 12:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-01-31",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "GGJ27 - Incheon - Utah Asia Campus (글로벌 게임잼 2027 인천)",
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj27-incheon-utah-asia-campus",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `오프라인(인천)`, `무료`, `대회`, `기술일반`",
+        "주최: 유타대학교 아시아캠퍼스",
+        "일시: 01. 29(금) ~ 01. 31(일) 18:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-01-31",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "제1회 AI 문해력 경진대회",
+      "url": "https://iapqb.org/challenge/",
+      "month": "27년 01월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `AI`",
+        "주최: 국제AI실무자격검정원(IAPQB)",
+        "접수: 12. 28(월) 06:00 ~ 01. 31(일) 23:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-01-31",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "Fabric Analyst in a Day — Power BI 사용자를 위한 Microsoft Fabric 실습 워크숍",
+      "url": "https://event-us.kr/hso/event/142642",
+      "month": "27년 02월",
+      "metadata": [
+        "분류: `오프라인(서울 종로구)`, `무료`, `세미나`, `클라우드`",
+        "주최: Microsoft · HSO Korea",
+        "접수: 12. 18(금) ~ 02. 01(월) 12:00"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-02-01",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "ROSCon Korea 2027",
+      "url": "https://roscon.ros.org/kr/2027/",
+      "month": "27년 02월",
+      "metadata": [
+        "분류: `오프라인(대구)`, `유료`, `세미나`, `기술일반`",
+        "주최: 핑크랩 · XYZ · DGIST",
+        "일시: 02. 01(월) 13:00 ~ 02. 03(수)"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2027-02-03",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "[현대자동차그룹] 개발자 컨퍼런스 Pleos 27",
+      "url": "https://event-us.kr/pleos27/event/143387",
+      "month": "27년 02월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `기술일반`",
+        "주최: 현대자동차그룹",
+        "접수: 12. 23(수) 09:00 ~ 02. 03(수) 23:30"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-02-03",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "KT AX FORMULA 2027",
+      "url": "https://enterprise.kt.com/campaign/axformula2027.do",
+      "month": "27년 02월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `무료`, `세미나`, `AI`",
+        "주최: KT",
+        "접수: 12. 21(월) ~ 02. 15(월) 23:59"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-02-15",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": "제3회 컴투스 글로벌 게임개발 공모전 '컴:온'",
+      "url": "https://contest.com2us.com/gamecontest/guide",
+      "month": "27년 02월",
+      "metadata": [
+        "분류: `온라인`, `무료`, `대회`, `기술일반`",
+        "주최: 컴투스",
+        "접수: 12. 23(수) 10:00 ~ 02. 25(목) 23:59"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-02-25",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
+          "style": "compact"
+        }
+      ]
+    },
+    {
+      "title": ".HACK Conference 2027",
+      "url": "https://event-us.kr/dothack/event/142679",
+      "month": "27년 03월",
+      "metadata": [
+        "분류: `오프라인(서울 강남구)`, `유료`, `세미나`, `기술일반`",
+        "주최: 프로젝트 플라즈마",
+        "접수: 12. 23(수) 09:00 ~ 03. 16(화) 23:59"
+      ],
+      "sent_at": "2026-12-29T05:10:14.338062",
+      "deadline": "2028-03-16",
+      "messages": [
+        {
+          "webhook": "DISCORD_WEBHOOK_URL",
+          "id": "1587336930897432617",
+          "style": "compact"
+        },
+        {
+          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
+          "id": "1587336937281167361",
           "style": "compact"
         }
       ]
