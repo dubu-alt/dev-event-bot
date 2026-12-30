@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-29T05:10:14.338062",
+  "updated_at": "2026-12-30T03:59:19.983025",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -4904,18 +4904,7 @@
       ],
       "sent_at": "2026-12-14T11:22:40.519524",
       "deadline": "2026-12-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1581994847479271455",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1581994850910343199",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
@@ -5133,18 +5122,7 @@
       ],
       "sent_at": "2026-12-18T03:00:20.465485",
       "deadline": "2026-12-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1583317977200074814",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1583317980333211799",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "AICD Global Hackathon 2027: App + Agent (한국 예선)",
@@ -5397,18 +5375,7 @@
       ],
       "sent_at": "2026-12-29T05:10:14.338062",
       "deadline": "2026-12-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1587336928917725345",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1587336932017315994",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2027년, 기업의 AI 전환을 이끄는 FDE는 어떻게 일할까? — AX 과제 발굴부터 폐쇄망 AI 개발까지",
@@ -5421,18 +5388,7 @@
       ],
       "sent_at": "2026-12-29T05:10:14.338062",
       "deadline": "2026-12-29",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1587336928917725345",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1587336932017315994",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "CoinEasy Seoul Live: Upside Arena Edition",
