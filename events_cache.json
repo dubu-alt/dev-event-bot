@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-30T03:59:19.983025",
+  "updated_at": "2026-12-31T04:09:27.798917",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -5401,18 +5401,7 @@
       ],
       "sent_at": "2026-12-29T05:10:14.338062",
       "deadline": "2026-12-30",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1587336928917725345",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1587336932017315994",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "CAU AI 창업 해커톤",
