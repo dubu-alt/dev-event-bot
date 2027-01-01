@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-12-31T04:09:27.798917",
+  "updated_at": "2027-01-01T04:27:57.477343",
   "boards": {
     "DISCORD_WEBHOOK_URL": {
       "id": "1562662554436640873"
@@ -848,19 +848,6 @@
       "messages": []
     },
     {
-      "title": "OpenAI DevDay Exchange 2026 - 서울",
-      "url": "https://events.openai.com/devdayexchange2026/",
-      "month": "26년 09월",
-      "metadata": [
-        "분류: `오프라인(서울)`, `무료`, `세미나`, `AI`",
-        "주최: OpenAI",
-        "접수: 08. 19(수) ~ 09. 04(금)"
-      ],
-      "sent_at": "2026-08-21T00:36:10.588942",
-      "deadline": "2026-09-04",
-      "messages": []
-    },
-    {
       "title": "GitHub Copilot Dev Days | Jeju",
       "url": "https://ticketa.co/event/ql1tygi5",
       "month": "26년 10월",
@@ -910,18 +897,7 @@
       ],
       "sent_at": "2026-09-08T01:51:16.399462",
       "deadline": "2026-12-31",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1546699428054835251",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1546699430533791836",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "[TTA/무료웨비나] QUANTUM PARADIGM: 양자가 바꿀 ICT 보안과 네트워크의 미래",
@@ -4377,18 +4353,7 @@
       ],
       "sent_at": "2026-12-01T12:47:57.371099",
       "deadline": "2026-12-31",
-      "messages": [
-        {
-          "webhook": "DISCORD_WEBHOOK_URL",
-          "id": "1577305256516124848",
-          "style": "compact"
-        },
-        {
-          "webhook": "DISCORD_SUMOKJANG_WEBHOOK",
-          "id": "1577305258894565467",
-          "style": "compact"
-        }
-      ]
+      "messages": []
     },
     {
       "title": "2026 사이버보안 정책 포럼 워크숍",
